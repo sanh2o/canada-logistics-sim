@@ -1,0 +1,212 @@
+{
+ "built": "2026-12-06T21:33:04+0100",
+ "scenario_id": "bc-south.baseline.m1",
+ "crs_analysis": "EPSG:3005",
+ "provinces_file": "provinces.json",
+ "region": {
+  "pop": 4676986,
+  "dwell": 2058292,
+  "land_km2": 247593.0,
+  "das": 7044,
+  "blocks": 43989,
+  "cds": 20,
+  "fsas": 175,
+  "national_fsas": 1643,
+  "bbox": [
+   -129.12,
+   48.25,
+   -114.054,
+   52.878
+  ]
+ },
+ "by_class": [
+  {
+   "cls": "large_urban",
+   "pop": 3318308,
+   "dwell": 1414109,
+   "land_km2": 1515.4,
+   "das": 4671
+  },
+  {
+   "cls": "medium_urban",
+   "pop": 386071,
+   "dwell": 168743,
+   "land_km2": 324.2,
+   "das": 601
+  },
+  {
+   "cls": "rural_metro",
+   "pop": 448847,
+   "dwell": 227561,
+   "land_km2": 202939.4,
+   "das": 762
+  },
+  {
+   "cls": "rural_remote",
+   "pop": 44469,
+   "dwell": 23055,
+   "land_km2": 42242.1,
+   "das": 213
+  },
+  {
+   "cls": "small_urban",
+   "pop": 479291,
+   "dwell": 224824,
+   "land_km2": 572.0,
+   "das": 797
+  }
+ ],
+ "layers": {
+  "da": {
+   "file": "da.geojson",
+   "features": 7044,
+   "bytes": 6766961
+  },
+  "db": {
+   "file": "db.geojson",
+   "features": 34885,
+   "bytes": 3908927
+  },
+  "fsa": {
+   "file": "fsa.geojson",
+   "features": 175,
+   "bytes": 1735050
+  },
+  "fsa_label": {
+   "file": "fsa_label.geojson",
+   "features": 175,
+   "bytes": 22386
+  },
+  "cd": {
+   "file": "cd.geojson",
+   "features": 20,
+   "bytes": 192167
+  },
+  "roads": {
+   "file": "roads.geojson",
+   "features": 2425,
+   "bytes": 1286345
+  },
+  "rail": {
+   "file": "rail.geojson",
+   "features": 51,
+   "bytes": 288715
+  },
+  "ferries": {
+   "file": "ferries.geojson",
+   "features": 156,
+   "bytes": 71288
+  },
+  "facilities": {
+   "file": "facilities.geojson",
+   "features": 4604,
+   "bytes": 851742
+  },
+  "national_fsa": {
+   "file": "national_fsa.geojson",
+   "features": 1643,
+   "bytes": 2342725
+  }
+ },
+ "facility_counts": {
+  "post_box": 3426,
+  "post_office": 537,
+  "community_mailbox": 366,
+  "ferry_terminal": 89,
+  "rail_yard": 76,
+  "parcel_locker": 39,
+  "named_site": 31,
+  "post_depot": 12,
+  "depot": 12,
+  "deposit_centre": 8,
+  "unconfirmed": 4,
+  "processing_plant": 2,
+  "processing_plant_minor": 2
+ },
+ "rail_operators": {
+  "CN": 1473.7,
+  "CPKC": 2024.2,
+  "Other": 610.6
+ },
+ "sources": {
+  "bc_gaf": {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/4ed0c389-43ed-4b00-b1be-7c259f47b6a0/resource/6c8eeb86-bb56-48e8-b734-0d25d6a51a7b/download/2021_92-151_x_bc.csv",
+   "layer": null,
+   "dest": "bc_gaf/2021_92-151_x_bc.csv",
+   "bytes": 34391852,
+   "sha256": "c641741be401a3e1eae88ecc4c693c6beb5c605f73178bd4415b11c23b7dedfc",
+   "features": null,
+   "fetched": "2026-12-04T23:23:33+0100"
+  },
+  "bc_cd": {
+   "url": "https://openmaps.gov.bc.ca/geo/pub/wfs",
+   "layer": "pub:WHSE_HUMAN_CULTURAL_ECONOMIC.CEN_CENSUS_DIVISIONS_SVW",
+   "dest": "bc_cd/cd.geojsonl",
+   "bytes": 1582188,
+   "sha256": "9590454bba5c859a7f306e58142b2c7cdea9b838644f343d809cf60a5d9da4b5",
+   "features": 29,
+   "fetched": "2026-12-04T22:59:16+0100"
+  },
+  "bc_ferry_terminals": {
+   "url": "https://openmaps.gov.bc.ca/geo/pub/wfs",
+   "layer": "pub:WHSE_IMAGERY_AND_BASE_MAPS.GSR_FERRY_TERMINALS_SV",
+   "dest": "bc_ferry/terminals.geojsonl",
+   "bytes": 117617,
+   "sha256": "251dcbf38fe7e9d29bdf89c8d8432f7d06e436b31891037ac8f16a23d6712952",
+   "features": 104,
+   "fetched": "2026-12-04T23:00:34+0100"
+  },
+  "bc_da": {
+   "url": "https://openmaps.gov.bc.ca/geo/pub/wfs",
+   "layer": "pub:WHSE_HUMAN_CULTURAL_ECONOMIC.CEN_CENSUS_DISSEM_AREAS_SVW",
+   "dest": "bc_da/da_2021.geojsonl",
+   "bytes": 31599794,
+   "sha256": "83b3c8ca72d000265749fade4de88a719decaaaabcb9932307ee8ec17ac58bdf",
+   "features": 7848,
+   "fetched": "2026-12-04T23:08:09+0100"
+  },
+  "bc_db": {
+   "url": "https://openmaps.gov.bc.ca/geo/pub/wfs",
+   "layer": "pub:WHSE_HUMAN_CULTURAL_ECONOMIC.CEN_CENSUS_DISSEM_BLOCKS_SVW",
+   "dest": "bc_db/db_2021.geojsonl",
+   "bytes": 110166809,
+   "sha256": "87781ffc3361f76f7de2067c41b0f090197dad921643a1d9118f1f17d50ecb29",
+   "features": 52423,
+   "fetched": "2026-12-04T23:09:22+0100"
+  },
+  "osm": {
+   "url": "https://download.geofabrik.de/north-america/canada/british-columbia-latest.osm.pbf",
+   "layer": null,
+   "dest": "osm/british-columbia-latest.osm.pbf",
+   "bytes": 1249269330,
+   "sha256": "93591a7e455e0a9eda8f122fcb0e48e55b7a2f105ff2f80b80d283e54686569e",
+   "features": null,
+   "fetched": "2026-12-04T23:13:53+0100"
+  },
+  "nrn": {
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrn_rrn/bc/nrn_rrn_bc_shp_en.zip",
+   "layer": null,
+   "dest": "nrn/nrn_rrn_bc_shp_en.zip",
+   "bytes": 71003254,
+   "sha256": "b68b1d25b2384593335fba953c4f63382b91fabc3edfcbec934f5fca296cf5a1",
+   "features": null,
+   "fetched": "2026-12-04T23:13:59+0100"
+  },
+  "nrwn": {
+   "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_nrwn_rfn/bc/nrwn_rfn_bc_shp_en.zip",
+   "layer": null,
+   "dest": "nrwn/nrwn_rfn_bc_shp_en.zip",
+   "bytes": 4777621,
+   "sha256": "2ed031b9bc319ef085356e2124e16c736e225db4466dacd1c5b5ca1b9b36097a",
+   "features": null,
+   "fetched": "2026-12-04T23:14:01+0100"
+  },
+  "statcan_fsa": {
+   "url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lfsa000b21a_e.zip",
+   "dest": "statcan_fsa/lfsa000b21a_e.zip",
+   "bytes": 162038215,
+   "sha256": "9fd2b6adf66e5716d06f91ebdcdb5d8a4e8b9eeb520f8b4285030d34319959db",
+   "fetched": "2026-12-05 (by hand, browser)"
+  }
+ }
+}

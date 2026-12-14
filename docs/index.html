@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canada Logistics Simulator · Pan-Canada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="/canada-logistics-sim/assets/index-Ct-Nc-CC.js"></script>
+  <link rel="stylesheet" crossorigin href="/canada-logistics-sim/assets/index-C-LP3Z1T.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <span class="kicker">Canada Logistics Simulator</span>
+      <span class="milestone">Pan-Canada strategic FSAs · per-province live flows, last mile &amp; full cost</span>
+    </div>
+    <nav>
+      <button id="open-drawer" class="ghost"><span class="long">Assumptions &amp; </span>Methods</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="panel">
+      <section class="story">
+        <p class="eyebrow" id="story-eyebrow">Pan-Canada · Southern BC full detail</p>
+        <h1>Where would mail and parcels get stuck?</h1>
+        <p class="thesis">Most homes sit on a tiny share of the land, while the rest are spread over mountains, valleys,
+          prairies, boreal forest and islands. Explore all 1,643 Canadian FSAs across 13 provinces and territories, and
+          zoom into provinces with full DA/block, cost/subsidy, live-flow and last-mile routing loaded on demand.</p>
+        <div class="callout"><strong>Demand numbers are national averages.</strong> The weekly rates are Canada Post's
+          2023 volumes per address (sources in Assumptions &amp; Methods), applied to census dwellings the same way
+          everywhere.</div>
+      </section>
+
+      <section id="scope-section">
+        <h2>Province &amp; scope</h2>
+        <div id="scope-pills" class="scope-pills"></div>
+        <div id="scope-status" class="scope-status"></div>
+      </section>
+
+      <section id="office-section" hidden>
+        <div id="office-head"></div>
+        <div id="office-status" class="note"></div>
+        <div id="office-kpis" class="stats"></div>
+        <h3 class="sub">Operating cost <span class="badge assumed">fleet costs assumed</span></h3>
+        <div id="office-opex"></div>
+        <p id="office-compare" class="note"></p>
+        <h3 class="sub">The delivery day</h3>
+        <div id="office-play" class="office-play"></div>
+        <div id="office-now" class="legend office-now"></div>
+        <p class="note">Each line is one vehicle's route on the streets (dashed: by boat); dots are census blocks, filled once delivered. Click a row, a route or a vehicle to follow it.</p>
+        <div id="office-warn"></div>
+        <div id="office-fleet"></div>
+        <h3 class="sub">Try other assumptions</h3>
+        <div id="office-controls"></div>
+        <p id="office-solver" class="note"></p>
+      </section>
+
+      <section id="live-section">
+        <h2>Watch the mail move <span class="badge assumed">timetable assumed</span></h2>
+        <p class="note">One delivery day, vehicle by vehicle: evening collection, flights, trains and trucks from the rest of
+          Canada, the plants, overnight trucks and ferries to every base, floatplanes to water-access places, then carriers on
+          their rounds. Zoom in to see single vehicles; click one to follow a piece of mail it carries.</p>
+        <button id="live-start" class="primary">Start the live day</button>
+        <p id="live-scope-note" class="note" hidden></p>
+        <div id="live-body" hidden>
+          <div class="live-track">
+            <label class="field">Track a piece from
+              <select id="live-origin"><option value="any">anywhere (by volume)</option><option value="local">a post office in the region</option>
+                <option value="air">the rest of Canada by air</option><option value="rail">the rest of Canada by rail</option><option value="road">the rest of Canada by highway</option></select>
+            </label>
+            <div class="btn-row"><button id="live-random" class="primary">Track a random piece</button><button id="live-pick" class="ghost">Pick a destination on the map</button></div>
+          </div>
+          <h3 class="sub">Where the mail is now</h3>
+          <div id="live-now"></div>
+          <div id="live-chart" class="live-chart"></div>
+          <div id="live-legend" class="legend"></div>
+          <h3 class="sub">How long mail takes</h3>
+          <div id="live-service"></div>
+          <p class="note">Try a different timetable (hours count from midnight starting the evening before, so 24 = midnight, 28 = 04:00):</p>
+          <div id="live-timetable"></div>
+          <h3 class="sub">Where it comes from</h3>
+          <div id="live-controls"></div>
+          <div id="live-totals"></div>
+        </div>
+      </section>
+
+      <section class="stats" id="stats"></section>
+
+      <section>
+        <h2>Homes versus land</h2>
+        <p class="note">Share of the region's dwellings and of its land area, by Statistics Canada settlement class.</p>
+        <div id="cliff"></div>
+      </section>
+
+      <section>
+        <h2>Map</h2>
+        <label class="field" id="unit-field">Areas
+          <select id="unit"></select>
+        </label>
+        <label class="field">Colour areas by
+          <select id="metric"></select>
+        </label>
+        <div id="legend" class="legend"></div>
+        <div id="layers" class="layers"></div>
+      </section>
+
+      <section>
+        <h2>Who pays for remote service <span class="badge assumed">first estimate</span></h2>
+        <p class="note">Full cost of serving each area (delivery route, truck runs from the plant, post offices, processing,
+          overhead) against the postage its mail brings in. Postage is the same everywhere, so costly places are carried by
+          the rest of the network. Change the policy to see who gains. Click an area for its numbers.</p>
+        <div id="cost-summary"><p class="note">Computing…</p></div>
+        <div id="cost-controls"></div>
+      </section>
+
+      <section>
+        <h2>Demand rates <span class="badge cited">national average</span></h2>
+        <div id="controls"></div>
+      </section>
+
+      <footer class="sources" id="sources-foot"></footer>
+    </aside>
+
+    <div class="map-wrap">
+      <div id="map"></div>
+      <div id="loading" class="loading">Loading layers…</div>
+      <div id="timebar" class="timebar" hidden></div>
+      <div id="tracker" class="tracker" hidden></div>
+    </div>
+  </main>
+
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">Every number, its source, and how it is used</p>
+        <h2>Assumptions &amp; Methods</h2>
+      </div>
+      <button id="close-drawer" class="ghost" aria-label="Close">Close</button>
+    </div>
+    <div class="drawer-tabs" id="drawer-tabs"></div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </div>
+
+</body>
+</html>

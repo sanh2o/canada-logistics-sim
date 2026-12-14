@@ -1,0 +1,238 @@
+{
+ "built": "2026-12-06T21:33:04+0100",
+ "crs_national": "EPSG:3347",
+ "national_fsa_file": "national_fsa.geojson",
+ "national_fsa_count": 1643,
+ "canada_bbox": [
+  -141.018,
+  41.681,
+  -52.619,
+  83.137
+ ],
+ "provinces": [
+  {
+   "code": "BC",
+   "pruid": "59",
+   "name": "British Columbia",
+   "bbox": [
+    -139.052,
+    48.297,
+    -114.054,
+    60.0
+   ],
+   "fsas": 191,
+   "rural_fsas": 18,
+   "land_km2": 920687.0,
+   "status": "full",
+   "status_note": "Southern BC full DA/block, cost/subsidy, live-flow & last-mile detail (20 census divisions)",
+   "das": 7044,
+   "blocks": 43989,
+   "pop": 4676986,
+   "dwell": 2058292,
+   "detail_bbox": [
+    -129.12,
+    48.25,
+    -114.054,
+    52.878
+   ],
+   "assets": {
+    "sim_network": "data/provinces/BC/sim_network.json",
+    "sim_blocks": "data/provinces/BC/sim_blocks.json",
+    "lastmile_index": "data/provinces/BC/lastmile/index.json",
+    "lastmile_dir": "data/provinces/BC/lastmile"
+   }
+  },
+  {
+   "code": "AB",
+   "pruid": "48",
+   "name": "Alberta",
+   "bbox": [
+    -120.003,
+    48.997,
+    -110.0,
+    60.0
+   ],
+   "fsas": 154,
+   "rural_fsas": 11,
+   "land_km2": 634658.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "SK",
+   "pruid": "47",
+   "name": "Saskatchewan",
+   "bbox": [
+    -110.01,
+    48.999,
+    -101.362,
+    60.0
+   ],
+   "fsas": 52,
+   "rural_fsas": 11,
+   "land_km2": 577060.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "MB",
+   "pruid": "46",
+   "name": "Manitoba",
+   "bbox": [
+    -102.008,
+    48.999,
+    -88.98,
+    60.0
+   ],
+   "fsas": 74,
+   "rural_fsas": 10,
+   "land_km2": 540310.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "ON",
+   "pruid": "35",
+   "name": "Ontario",
+   "bbox": [
+    -95.156,
+    41.681,
+    -74.343,
+    56.862
+   ],
+   "fsas": 520,
+   "rural_fsas": 56,
+   "land_km2": 892412.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "QC",
+   "pruid": "24",
+   "name": "Quebec",
+   "bbox": [
+    -79.763,
+    44.991,
+    -57.105,
+    62.582
+   ],
+   "fsas": 414,
+   "rural_fsas": 39,
+   "land_km2": 1298600.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "NB",
+   "pruid": "13",
+   "name": "New Brunswick",
+   "bbox": [
+    -69.053,
+    44.568,
+    -63.771,
+    48.073
+   ],
+   "fsas": 110,
+   "rural_fsas": 0,
+   "land_km2": 71249.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "NS",
+   "pruid": "12",
+   "name": "Nova Scotia",
+   "bbox": [
+    -66.395,
+    43.388,
+    -59.661,
+    47.228
+   ],
+   "fsas": 77,
+   "rural_fsas": 14,
+   "land_km2": 52825.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "PE",
+   "pruid": "11",
+   "name": "Prince Edward Island",
+   "bbox": [
+    -64.414,
+    45.948,
+    -61.971,
+    47.059
+   ],
+   "fsas": 7,
+   "rural_fsas": 2,
+   "land_km2": 5681.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "NL",
+   "pruid": "10",
+   "name": "Newfoundland and Labrador",
+   "bbox": [
+    -67.822,
+    46.611,
+    -52.619,
+    60.378
+   ],
+   "fsas": 35,
+   "rural_fsas": 13,
+   "land_km2": 358170.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "YT",
+   "pruid": "60",
+   "name": "Yukon",
+   "bbox": [
+    -141.018,
+    60.0,
+    -123.789,
+    69.647
+   ],
+   "fsas": 3,
+   "rural_fsas": 2,
+   "land_km2": 472345.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "NT",
+   "pruid": "61",
+   "name": "Northwest Territories",
+   "bbox": [
+    -136.469,
+    60.0,
+    -102.0,
+    78.805
+   ],
+   "fsas": 3,
+   "rural_fsas": 2,
+   "land_km2": 1127712.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  },
+  {
+   "code": "NU",
+   "pruid": "62",
+   "name": "Nunavut",
+   "bbox": [
+    -120.725,
+    51.253,
+    -61.091,
+    83.137
+   ],
+   "fsas": 3,
+   "rural_fsas": 3,
+   "land_km2": 1836994.0,
+   "status": "strategic_fsa",
+   "status_note": "National FSA layer loaded; awaiting StatCan 2021 DA/DB/GAF browser pack for street-level detail"
+  }
+ ]
+}

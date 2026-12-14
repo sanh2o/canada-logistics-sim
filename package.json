@@ -1,0 +1,22 @@
+{
+  "name": "canada-logistics-sim",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config web_ui/vite.config.ts",
+    "build": "tsc --noEmit -p tsconfig.json && vite build --config web_ui/vite.config.ts",
+    "preview": "wrangler dev",
+    "deploy:preview": "npm run build && wrangler versions upload --preview-alias",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.21.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "wrangler": "^4.171.0"
+  }
+}
